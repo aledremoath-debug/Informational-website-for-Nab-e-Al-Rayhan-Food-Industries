@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأغا - عصائر المانجو الطبيعية</title>
+    <link rel="stylesheet" href="components/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="components/css/pages/al-agha.css">
+    <script src="components/js/pages/al-agha.js" defer></script>
+</head>
+
+<body data-page="al-agha" data-theme="agha">
+
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <img src="images/logo.png" alt="نبع الريحان" class="loader-logo">
+        <div class="loader-spinner"></div>
+        <p class="loader-text">جاري التحميل...</p>
+    </div>
+
+    <!-- Navbar Container -->
+    <div id="navbar-container"></div>
+
+
+    <!-- Brand Story -->
+    <section class="brand-story reveal">
+        <div class="brand-story-text">
+            <h2>قصة الجودة الطبيعية</h2>
+            <p>في الأغا، نؤمن بأن الطبيعة تقدم دائماً الأفضل. لذا، نختار بعناية أجود حبات المانجو الناضجة لنعصرها
+                ونقدمها لكم في شكلها الأنقى. التزامنا بالجودة يبدأ من المزرعة وينتهي في عبوة العصير التي تصل إليكم، مما
+                يضمن طعماً غنياً وفائدة غذائية عالية.</p>
+        </div>
+        <div class="brand-story-image">
+            <img src="images/al_agha_mango.png" alt="انتعاش الأغا">
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="product-showcase">
+        <h2 class="reveal">اكتشف أنواعنا</h2>
+        <div class="product-grid">
+            <div class="agha-product-card reveal" onclick="openModal('small')" style="cursor: pointer;">
+                <img src="images/al_agha_mango.png" alt="مانجو صغير">
+                <h3>مانجو الأغا - صغير</h3>
+                <span class="size-badge">250 مل</span>
+            </div>
+            <div class="agha-product-card reveal" onclick="openModal('medium')" style="cursor: pointer;">
+                <img src="images/al_agha_mango.png" alt="مانجو وسط">
+                <h3>مانجو الأغا - وسط</h3>
+                <span class="size-badge">500 مل</span>
+            </div>
+            <div class="agha-product-card reveal" onclick="openModal('large')" style="cursor: pointer;">
+                <img src="images/al_agha_mango.png" alt="مانجو كبير">
+                <h3>مانجو الأغا - كبير</h3>
+                <span class="size-badge">1 لتر</span>
+            </div>
+            <div class="agha-product-card reveal" onclick="openModal('family')" style="cursor: pointer;">
+                <img src="images/al_agha_mango.png" alt="مانجو عائلي">
+                <h3>مانجو الأغا - عائلي</h3>
+                <span class="size-badge">2 لتر</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="product-modal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img src="images/al_agha_mango.png" alt="منتج الأغا" id="modalImage">
+                </div>
+                <div class="modal-info">
+                    <span class="modal-badge" id="modalBadge">250 مل</span>
+                    <h2 id="modalTitle">مانجو الأغا - صغير</h2>
+                    <p class="modal-description" id="modalDescription">الحجم المثالي للاستمتاع الفردي</p>
+
+                    <div class="modal-features">
+                        <div class="feature-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>طبيعي 100%</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-ban"></i>
+                            <span>بدون مواد حافظة</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <span>غني بالفيتامينات</span>
+                        </div>
+                    </div>
+
+                    <div class="nutrition-info">
+                        <h4><i class="fas fa-info-circle"></i> القيمة الغذائية</h4>
+                        <div class="nutrition-grid">
+                            <div class="nutrition-item">
+                                <span class="value" id="calories">120</span>
+                                <span class="label">سعرة حرارية</span>
+                            </div>
+                            <div class="nutrition-item">
+                                <span class="value">28g</span>
+                                <span class="label">كربوهيدرات</span>
+                            </div>
+                            <div class="nutrition-item">
+                                <span class="value">60%</span>
+                                <span class="label">فيتامين C</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="contact.html" class="modal-cta">
+                        <i class="fas fa-phone"></i> تواصل للطلب
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Container -->
+    <div id="footer-container"></div>
+
+    <!-- WhatsApp Button Container -->
+    <div id="whatsapp-container"></div>
+
+
+
+    <!-- Load Components -->
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/whatsapp-button.js"></script>
+    <script src="components/back-to-top.js"></script>
+    <script src="components/main.js"></script>
+</body>
+
+</html>

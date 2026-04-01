@@ -1,0 +1,16 @@
+/* ============================================
+   MAIN STYLES - Component Imports
+   Component Thinking Architecture
+   ============================================ */
+
+/* Base styles - Variables, Reset, Typography */
+@import url('./base.css');
+
+/* Components */
+@import url('./navbar.css');
+@import url('./hero-slider.css');
+@import url('./buttons.css');
+@import url('./cards.css');
+@import url('./footer.css');
+@import url('./utilities.css');
+@import url('./responsive.css');

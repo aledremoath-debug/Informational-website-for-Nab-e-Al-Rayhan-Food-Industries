@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="نبع الريحان للصناعات الغذائية - الجودة والأصالة في كل منتج">
+    <title>نبع الريحان - الموقع الرسمي</title>
+
+    <!-- Preconnect to Font Domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Preload LCP Image -->
+    <link rel="preload" href="images/hero_bg.png" as="image">
+
+    <!-- CSS Files (Direct links to avoid @import chain) -->
+    <link rel="stylesheet" href="components/css/base.css">
+    <link rel="stylesheet" href="components/css/navbar.css">
+    <link rel="stylesheet" href="components/css/hero-slider.css">
+    <link rel="stylesheet" href="components/css/buttons.css">
+    <link rel="stylesheet" href="components/css/cards.css">
+    <link rel="stylesheet" href="components/css/footer.css">
+    <link rel="stylesheet" href="components/css/utilities.css">
+    <link rel="stylesheet" href="components/css/responsive.css">
+
+    <!-- Fonts - Optimized Loading -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" as="style"
+        onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    </noscript>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Page Specific CSS -->
+    <link rel="stylesheet" href="components/css/pages/home.css">
+</head>
+
+<body data-page="index" data-theme="default">
+
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <img src="images/logo.png" alt="نبع الريحان" class="loader-logo">
+        <div class="loader-spinner"></div>
+        <p class="loader-text">جاري التحميل...</p>
+    </div>
+
+    <!-- Navbar Container -->
+    <div id="navbar-container"></div>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+        <div class="slide active slide-1">
+            <div class="slide-content">
+                <h1>نبع الريحان للصناعات الغذائية</h1>
+                <p>الجودة والأصالة في كل منتج نقدمه لكم</p>
+                <a href="products.html" class="btn btn-primary mt-4">اكتشف منتجاتنا</a>
+            </div>
+        </div>
+        <div class="slide slide-2">
+            <div class="slide-content">
+                <h1>عصائر الأغا</h1>
+                <p>انتعاش المانجو الطبيعي بنكهة لا تُنسى</p>
+                <a href="al-agha.html" class="btn btn-primary">اكتشف الأغا</a>
+            </div>
+        </div>
+        <div class="slide slide-3">
+            <div class="slide-content">
+                <h1>منتجات دريم</h1>
+                <p>الفخامة والطعم المميز للكتشب والشطة</p>
+                <a href="dream.html#products-selection" class="btn btn-primary">اكتشف دريم</a>
+            </div>
+        </div>
+    </section>
+    <!-- Discover More Section -->
+    <section class="section-teaser reveal">
+        <h2>اكتشف عالماً من الجودة</h2>
+        <p>نحن في نبع الريحان نفخر بتقديم تشكيلة واسعة من المنتجات التي صنعت بحب وعناية لتناسب ذوقكم الرفيع. استكشف
+            علاماتنا التجارية الرائدة ومنتجاتنا المتميزة.</p>
+
+        <div class="teaser-grid">
+            <!-- Al-Agha Mango Teaser -->
+            <a href="al-agha.html" class="teaser-card card-agha">
+                <div class="teaser-content">
+                    <h3>عصائر الأغا</h3>
+                    <span class="btn">شاهد الكل</span>
+                </div>
+            </a>
+
+            <!-- Dream Ketchup Teaser -->
+            <a href="dream.html#ketchup" class="teaser-card card-ketchup">
+                <div class="teaser-content">
+                    <h3>كتشب دريم</h3>
+                    <span class="btn">شاهد الكل</span>
+                </div>
+            </a>
+
+            <!-- Dream Hot Sauce Teaser -->
+            <a href="dream.html#hotsauce" class="teaser-card card-hotsauce">
+                <div class="teaser-content">
+                    <h3>شطة دريم</h3>
+                    <span class="btn">شاهد الكل</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Brief -->
+    <section class="about-brief reveal">
+        <div class="brief-container">
+            <h2>نبع الريحان.. قصة الجودة</h2>
+            <p>شركة نبع الريحان هي رائدة في الصناعات الغذائية، نلتزم بتقديم منتجات عالية الجودة تلبي تطلعات عملائنا. من
+                خلال
+                علاماتنا التجارية "الأغا" و"دريم"، نسعى دائماً للتميز في المذاق والجودة العالمية، معتمدين على أرقى
+                المكونات
+                الطبيعية وأحدث تقنيات الإنتاج.</p>
+        </div>
+    </section>
+
+    <!-- Footer Container -->
+    <div id="footer-container"></div>
+
+    <!-- WhatsApp Button Container -->
+    <div id="whatsapp-container"></div>
+
+    <!-- Load Components -->
+    <!-- Load Components -->
+    <script src="components/navbar.js" defer></script>
+    <script src="components/footer.js" defer></script>
+    <script src="components/whatsapp-button.js" defer></script>
+    <script src="components/back-to-top.js" defer></script>
+    <script src="components/main.js" defer></script>
+</body>
+
+</html>
